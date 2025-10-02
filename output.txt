@@ -1,0 +1,51 @@
+
+My Cart
+======
+
+Cart Owner: Khadija Warraich
+
+[Music]
+Product ID: 1   Product Name: The Tortured Poets Department
+Price: $12.99   Product Review Rate: 9.8
+Singer Name: Taylor Swift
+Genre: Pop
+
+[Music]
+Product ID: 3   Product Name: Short n’ Sweet
+Price: $13.75   Product Review Rate: 9.6
+Singer Name: Sabrina Carpenter
+Genre: Pop
+
+[Movie]
+Product ID: 2   Product Name: Interstellar
+Price: $24.99   Product Review Rate: 9.7
+Release Year: 2014
+Film Rating: PG
+Runtime: 169
+Director Name: Christopher Nolan
+
+[E book]
+Product ID: 5   Product Name: The Old Man and the Sea
+Price: $8.3   Product Review Rate: 9.5
+Author: Ernest Hemmingway
+Pages: 127
+
+[Movie]
+Product ID: 6   Product Name: Star Wars
+Price: $22   Product Review Rate: 8.5
+Release Year: 1977
+Film Rating: PG
+Runtime: 120
+Director Name: George Lucas
+
+[Paper book]
+Product ID: 9   Product Name: Pride and Prejudice
+Price: $11.25   Product Review Rate: 9.3
+Author: Jane Austen
+Pages: 279
+
+===== Summary of Purchase ======
+Total number of purchases: 6
+Total purchasing amount: $93.28
+Average cost: $15.55
+
